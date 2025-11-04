@@ -35,10 +35,10 @@ function getWeather(){
         // Corrected innerHTML typo (was innerHtml) and updated content structure
         resultDiv.innerHTML = `
         <div class="weather-result">
-            <h2>Weather in ${locationName}</h2>
+            <h2>📍Weather in ${locationName}</h2>
             <p><b>${condition}</b></p>
-            <p>Temperature: ${tempC} °C</p>
-            <p>Humidity: ${humidity}%</p>
+            <p>🌡️Temperature: ${tempC} °C</p>
+            <p>💧Humidity: ${humidity}%</p>
         </div>
         `;
 

@@ -9,19 +9,29 @@ body{
     background-image: url('image_weather.jpg');
     background-size: cover;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
 }
 
 .container{
-    background: linear-gradient(125deg,#8eeeff2b,#ffffff3b);
-    border: 2px solid rgba(255, 255, 255, 0.555);
+    background: linear-gradient(125deg,#8eeeff2b,#ffffff37);
+    border: 2px solid rgba(255, 255, 255, 0.455);
     backdrop-filter: blur(10px) saturate(150%);
     padding: 30px;
+    margin: 100px auto;
     border-radius: 15px;
     text-align: center;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-    margin: 100px auto;
+    box-shadow: 
+        0 4px 12px rgba(0, 0, 0, 0.2), 
+        inset 0 0 15px rgba(255, 255, 255, 0.7);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.container:hover{
+    transform: scale(1.01);
+    box-shadow: 
+        0 8px 20px rgba(0, 0, 0, 0.3), 
+        inset 0 0 23px rgba(255, 255, 255, 0.9);
 }
 
 input{
@@ -37,19 +47,38 @@ input:focus{
 }
 
 button{
-    padding: 10px 20px;
-    border: none;
-    background:#3498db;
-    color: white;
-    font-weight: bold;;
+    font-weight: bold;
+    width: 70%;
+    background: linear-gradient(125deg,#8eeeff2b,#ffffff37);
+    border: 2px solid rgba(255, 255, 255, 0.455);
+    backdrop-filter: blur(10px) saturate(150%);
+    padding: 10px 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 
+        0 4px 12px rgba(0, 0, 0, 0.2), 
+        inset 0 0 15px rgba(255, 255, 255, 0.7);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
     cursor: pointer;
-    border-radius: 5px;
 }
 button:hover{
-    background: #2980b9;
+    transform: scale(1.02);
+    box-shadow: 
+        0 4px 12px rgba(0, 0, 0, 0.2), 
+        inset 0 0 25px rgba(255, 255, 255, 0.7);
 }
 
 #result{
-    margin-top: 20px;
-    font-size: 18px;
+    color: white;
+    background: linear-gradient(125deg,#30303065,#59585867);
+    border: 2px solid rgba(79, 77, 77, 0.455);
+    backdrop-filter: blur(10px) saturate(150%);
+    padding: 30px;
+    margin: -50px 0;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 
+        0 4px 12px rgba(0, 0, 0, 0.2), 
+        inset 0 0 15px rgba(36, 36, 36, 0.7);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
